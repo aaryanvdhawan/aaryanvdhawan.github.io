@@ -1,5 +1,5 @@
 # Aaryan's Personal Website
-**Can be found [here](https://actualgem.github.io)**
+**Can be found [here](https://aaryanvdhawan.github.io)**
 
 This website is based on the [Academic Pages template](https://github.com/academicpages/academicpages.github.io). It is designed to be a simple, easy-to-use template for academics and professionals to showcase their work, publications, and projects. The template is built using Jekyll, a static site generator, and is hosted on GitHub Pages.
 
