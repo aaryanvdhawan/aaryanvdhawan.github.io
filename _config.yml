@@ -25,11 +25,13 @@ author:
   avatar           : "IMG_0022.JPG"
   name             : "Aaryan Dhawan"
   pronouns         : # example: "she/her"  
-  bio              : "Master of Engineering, Computer Engineering student at Virginia Tech. Specializes in areas such as Computer Architecture, 
-                      RTL design, Digital IC design and manufacturing, and is currently doing research in neuromorphic computing hardware design 
+  bio              : "Currently working in IBM Infrastructure on the Z series Mainframe Processors as a 
+                      Pre-Silicon Verification/Post-Silicon Validation Engineer on the memory and cache system. 
+                      Previously, I was a student at Virginia Tech where I completed a Master of Engineering (MEng) and BS in Computer Engineering. My background is in 
+                      Computer Architecture, RTL design, VLSI Circuit Design, and neuromorphic computing hardware design 
                       with the Brain Inspired Computing, Communications, and Security (BRICCS) Lab at Virginia Tech. "
-  location         : "Fairfax, VA, USA"
-  employer         : "Virginia Tech"
+  location         : "Poughkeepsie, NY, USA"
+  employer         : "IBM"
   uri              : # URL
   email            : "aaryanvaldhawan@gmail.com" 
 
